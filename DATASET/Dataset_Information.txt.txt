@@ -1,0 +1,9 @@
+Dataset Information:
+
+Dataset Name: Online Shoppers Purchasing Intention Dataset
+
+Total Rows: 12,330 (12,205 after removing 125 duplicates)
+
+Independent Features: 17 (10 numerical, 7 categorical/boolean)
+
+Target Variable: Revenue (Binary: True = Purchase, False = No Purchase)
